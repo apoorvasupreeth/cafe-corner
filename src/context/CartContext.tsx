@@ -131,9 +131,6 @@ export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children
         ];
       }
     });
-
-    // Provide affirmative feedback by opening the cart drawer on mobile or desktop
-    setIsCartDrawerOpen(true);
   };
 
   const updateQuantity = (cartItemId: string, delta: number) => {
