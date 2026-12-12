@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Plus, Check, SlidersHorizontal } from 'lucide-react';
+import { Plus, Check } from 'lucide-react';
 import type { MenuItem } from '../types/database';
 import { useCart } from '../context/CartContext';
 
@@ -64,19 +64,6 @@ export const MenuItemRow: React.FC<MenuItemRowProps> = ({ item }) => {
         </span>
 
         <div className="flex items-center gap-1.5">
-          <button
-            type="button"
-            onClick={(e) => {
-              e.stopPropagation();
-              handleCustomize();
-            }}
-            className="text-xs text-stone-600 hover:text-amber-850 font-medium px-2 py-1.5 rounded hover:bg-stone-100 flex items-center gap-1 transition-colors"
-            title="Customize with toppings"
-          >
-            <SlidersHorizontal className="w-3.5 h-3.5" />
-            <span className="hidden xs:inline">Customize</span>
-          </button>
-
           <button
             type="button"
             disabled={!isAvailable}

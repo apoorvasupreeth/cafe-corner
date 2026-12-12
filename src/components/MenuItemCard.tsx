@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Plus, Check, SlidersHorizontal } from 'lucide-react';
+import { Plus, Check } from 'lucide-react';
 import type { MenuItem } from '../types/database';
 import { useCart } from '../context/CartContext';
 import { getFallbackImage } from '../assets/images';
@@ -90,19 +90,7 @@ export const MenuItemCard: React.FC<MenuItemCardProps> = ({ item }) => {
         </div>
 
         {/* Action Bar */}
-        <div className="mt-4 pt-3 border-t border-stone-100 flex items-center justify-between gap-2">
-          <button
-            type="button"
-            onClick={(e) => {
-              e.stopPropagation();
-              handleCustomize();
-            }}
-            className="text-xs text-stone-600 hover:text-amber-850 font-medium flex items-center gap-1 py-1 hover:underline underline-offset-2 transition-colors"
-          >
-            <SlidersHorizontal className="w-3.5 h-3.5" />
-            <span>Customize</span>
-          </button>
-
+        <div className="mt-4 pt-3 border-t border-stone-100 flex items-center justify-end gap-2">
           <button
             type="button"
             disabled={!isAvailable}
